@@ -14,7 +14,7 @@ const vistaDetalle = document.getElementById("vista-detalle");     // Sección d
 // Función async porque fetch() es una operación asíncrona (tarda en responder)
 async function traerDatos() {
     try {
-        const response = await fetch("/data.json");  // Pide el archivo JSON al servidor
+        const response = await fetch("./data.json");  // Pide el archivo JSON al servidor
         const data = await response.json();          // Convierte la respuesta a objeto JS
         return data;                                 // Devuelve el array de países
     } catch (error) {
