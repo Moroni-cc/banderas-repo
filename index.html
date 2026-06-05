@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en" class="">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="./scripts/banderas.js"></script>
+  <script type="module" src="./scripts/darkmode.js"></script>
+  <title>dia-23</title>
+</head>
+
+<body class="bg-[#fafafa] text-gray-900 dark:bg-[#202d36] dark:text-gray-100 min-h-screen">
+
+  <header class="bg-white dark:bg-[#2b3743] shadow-sm sticky top-0 z-10">
+    <div class="max-w-7xl mx-auto px-4 md:px-8 py-6 flex justify-between items-center ">
+      <h1 class="font-extrabold text-base md:text-xl tracking-wide">Where in the world?</h1>
+      <button id="btndark" class="flex items-center gap-2 font-semibold text-sm cursor-pointer select-none">
+        <span class="block dark:hidden">⏾ Dark Mode</span>
+        <span class="hidden dark:block">☀︎ Light Mode</span>
+      </button>
+    </div>
+  </header>
+
+  <main class="max-w-7xl mx-auto px-4 md:px-8 py-8 md:py-12">
+
+    <div id="contenedor-lista">
+      <section class="flex flex-col md:flex-row md:justify-between gap-6 mb-12">
+        <div class="relative w-full md:max-w-md bg-white dark:bg-[#2b3743] rounded-md shadow-sm flex items-center px-6">
+          <i class="text-gray-400 dark:text-gray-300 mr-4"></i>
+          <input type="text" id="input-search" placeholder="Search for a country..."
+            class="w-full bg-transparent py-4 text-sm outline-none placeholder-gray-400 dark:placeholder-gray-300">
+        </div>
+
+        <div class="w-52 bg-white dark:bg-[#2b3743] rounded-md shadow-sm px-4">
+          <select id="select-region"
+            class="w-full bg-transparent py-4 text-sm outline-none cursor-pointer font-medium text-gray-700 dark:text-gray-300">
+            <option class="text-gray-600" value="">Filter by Region</option>
+            <option class="text-gray-600" value="Africa">Africa</option>
+            <option class="text-gray-600" value="Americas">Americas</option>
+            <option class="text-gray-600" value="Asia">Asia</option>
+            <option class="text-gray-600" value="Europe">Europe</option>
+            <option class="text-gray-600" value="Oceania">Oceania</option>
+            <option class="text-gray-600" value="Polar">Polar</option>
+          </select>
+        </div>
+      </section>
+
+      <section id="grid-paises" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-10 md:gap-14">
+      </section>
+    </div>
+
+    <div id="vista-detalle" class="hidden"></div>
+
+  </main>
+</body>
+
+</html>
